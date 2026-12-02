@@ -1,7 +1,11 @@
-// console.log("*" + "*");
-const pattern = (n) => {
+function pattern(n) {
   for (let i = 1; i <= n; i++) {
-    console.log("*");
+    let row = "";
+    for (let j = 1; j <= i; j++) {
+      row += "* ";
+    }
+    console.log(row);
   }
-};
-pattern(5);
+}
+
+pattern(5)
